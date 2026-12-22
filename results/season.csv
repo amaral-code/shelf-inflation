@@ -1,0 +1,19 @@
+code,name,swing,peak,trough,out_of_sample_r
+1103,Roots and tomatoes,32.098,May,Aug,0.489
+1105,Leafy vegetables,11.556,Apr,Sep,0.679
+1101,"Rice, beans and grains",8.561,Mar,Aug,0.053
+1111,Milk and dairy,6.319,Jun,Jan,0.362
+1113,Oils and fats,5.958,Jan,Aug,0.46
+1108,Fish,4.982,Apr,Sep,0.816
+1106,Fruit,4.561,Mar,Jun,0.342
+1110,Poultry and eggs,4.212,May,Sep,0.313
+1107,Meat,3.904,May,Sep,0.417
+1116,Salt and condiments,3.822,Jun,Mar,0.333
+6301,Personal care,3.41,Jun,Nov,0.078
+1114,Coffee and drinks,2.967,Apr,Nov,0.222
+1109,Processed meat,1.992,Jun,Nov,0.379
+1115,Canned food,0.955,May,Dec,-0.297
+1102,Flour and pasta,0.938,Jun,Sep,0.232
+1104,Sugar and sweets,0.922,May,Sep,0.283
+1112,Bread and biscuits,0.867,May,Dec,-0.072
+2104,Cleaning products,0.769,Aug,Nov,0.212

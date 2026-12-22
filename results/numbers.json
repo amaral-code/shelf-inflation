@@ -1,0 +1,195 @@
+{
+  "last_month": "2026-11",
+  "ipca_12_months": 4.816,
+  "ipca_36_months": 14.829,
+  "food_at_home_36_months": 20.031,
+  "elasticity": {
+    "Clothing": {
+      "panel": {
+        "elasticity": -0.584,
+        "low": -0.92,
+        "high": -0.249,
+        "rows": 1494
+      },
+      "panel_with_pandemic": {
+        "elasticity": -0.457,
+        "low": -0.947,
+        "high": 0.033,
+        "rows": 1802
+      },
+      "without_one_state": {
+        "min": -0.724,
+        "max": -0.512
+      },
+      "placebo_future_price": {
+        "elasticity": -0.513,
+        "low": -1.431,
+        "high": 0.404,
+        "rows": 1374
+      },
+      "survey_deflator": {
+        "elasticity": -0.788,
+        "low": -1.347,
+        "high": -0.229,
+        "rows": 1518
+      },
+      "national": {
+        "elasticity": -1.426,
+        "low": -2.222,
+        "high": -0.63,
+        "income": 1.395,
+        "rows": 136
+      }
+    },
+    "Furniture and appliances": {
+      "panel": {
+        "elasticity": -0.831,
+        "low": -1.709,
+        "high": 0.047,
+        "rows": 1494
+      },
+      "panel_with_pandemic": {
+        "elasticity": -0.837,
+        "low": -1.504,
+        "high": -0.17,
+        "rows": 1802
+      },
+      "without_one_state": {
+        "min": -1.055,
+        "max": -0.576
+      },
+      "placebo_future_price": {
+        "elasticity": 0.151,
+        "low": -0.47,
+        "high": 0.771,
+        "rows": 1374
+      },
+      "survey_deflator": {
+        "elasticity": -1.19,
+        "low": -1.852,
+        "high": -0.528,
+        "rows": 1518
+      },
+      "national": {
+        "elasticity": -0.769,
+        "low": -2.096,
+        "high": 0.557,
+        "income": 1.354,
+        "rows": 136
+      }
+    },
+    "Pharmacy and cosmetics": {
+      "panel": {
+        "elasticity": -0.531,
+        "low": -0.894,
+        "high": -0.168,
+        "rows": 1494
+      },
+      "panel_with_pandemic": {
+        "elasticity": -0.651,
+        "low": -0.96,
+        "high": -0.342,
+        "rows": 1802
+      },
+      "without_one_state": {
+        "min": -0.595,
+        "max": -0.414
+      },
+      "placebo_future_price": {
+        "elasticity": 0.024,
+        "low": -0.558,
+        "high": 0.605,
+        "rows": 1374
+      },
+      "survey_deflator": {
+        "elasticity": -1.019,
+        "low": -1.475,
+        "high": -0.563,
+        "rows": 1518
+      },
+      "national": {
+        "elasticity": -0.921,
+        "low": -1.173,
+        "high": -0.669,
+        "income": 0.689,
+        "rows": 136
+      }
+    },
+    "Supermarkets": {
+      "panel": {
+        "elasticity": -0.542,
+        "low": -1.089,
+        "high": 0.006,
+        "rows": 1494
+      },
+      "panel_with_pandemic": {
+        "elasticity": -0.524,
+        "low": -0.99,
+        "high": -0.057,
+        "rows": 1802
+      },
+      "without_one_state": {
+        "min": -0.665,
+        "max": -0.422
+      },
+      "placebo_future_price": {
+        "elasticity": 0.377,
+        "low": -0.04,
+        "high": 0.794,
+        "rows": 1374
+      },
+      "survey_deflator": {
+        "elasticity": -0.85,
+        "low": -1.437,
+        "high": -0.263,
+        "rows": 1518
+      },
+      "national": {
+        "elasticity": -0.329,
+        "low": -0.473,
+        "high": -0.184,
+        "income": 0.495,
+        "rows": 136
+      }
+    },
+    "Vehicle fuel": {
+      "panel": {
+        "elasticity": -0.55,
+        "low": -0.85,
+        "high": -0.251,
+        "rows": 1494
+      },
+      "panel_with_pandemic": {
+        "elasticity": -0.767,
+        "low": -0.991,
+        "high": -0.542,
+        "rows": 1802
+      },
+      "without_one_state": {
+        "min": -0.615,
+        "max": -0.459
+      },
+      "placebo_future_price": {
+        "elasticity": 0.013,
+        "low": -0.357,
+        "high": 0.383,
+        "rows": 1374
+      },
+      "survey_deflator": {
+        "elasticity": -0.599,
+        "low": -0.967,
+        "high": -0.23,
+        "rows": 1518
+      },
+      "national": {
+        "elasticity": -0.4,
+        "low": -0.549,
+        "high": -0.252,
+        "income": 1.061,
+        "rows": 136
+      }
+    }
+  },
+  "supermarket_ceiling_for_1pct_volume": 1.846,
+  "supermarket_ceiling_worst_case": 0.918
+}
